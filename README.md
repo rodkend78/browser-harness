@@ -1,3 +1,5 @@
+> **Fork by [rodkend78](https://github.com/rodkend78)** — maintainer of the [Skool classroom domain skill](https://github.com/browser-use/browser-harness/pull/533). See open contributions: [#486](https://github.com/browser-use/browser-harness/pull/486) [#491](https://github.com/browser-use/browser-harness/pull/491) [#533](https://github.com/browser-use/browser-harness/pull/533).
+
 <img src="https://raw.githubusercontent.com/browser-use/media/main/browser-harness/banner-ink.svg" alt="Browser Harness" width="100%" />
 
 # Browser Harness ♞
